@@ -36,7 +36,7 @@ nav {
 }
 
 nav img {
-    width: 120px;
+    width: 100px;
     height: 100%;
     margin: 30px;
     padding: 15px 15px;
@@ -364,12 +364,16 @@ section .texto-experiencias p {
 }
 
 .ruta-boton a {
-    color: #FF6B24;
+    color: #ff6924ad;
     text-decoration: none;
-    background-color: #FFF;
+    background-color: #FFFf;
     padding: 10px;
     font-family: teko;
     font-size: 20px;
+    transition: all 24ms ease;
+}
+.ruta-boton a:hover{
+    color: #f35208;
 }
 
 .contenido-padre {
@@ -428,6 +432,15 @@ section .texto-experiencias p {
 }
 
 /* MAPAS */
+.mapas-none[open]{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    padding: 2rem;
+    border: none;
+    border-radius: 14px;
+    }
+
 .maps {
     width: 100%;
     background: rgba(23, 19, 31, 0.86);
@@ -896,12 +909,12 @@ nav {
 
     /* Rutas */
     .rutas {
-        padding: 0 1rem;
-        gap: 5rem;
+        padding: 1.5rem 1rem;
+        gap: 1rem;
     }
 
     .rutas h2 {
-        font-size: 1.75rem;
+        font-size: 1.5rem;
     }
 
     .rutas p {
@@ -909,15 +922,18 @@ nav {
     }
 
     .ruta-boton a {
-        font-size: 1.125rem;
-        padding: 0.5rem 2rem;
+        display: block;
+        font-size: 0.9rem;
+        padding: 0.6rem 1.2rem;
+        text-align: center;
+        white-space: nowrap;
     }
 
     /* mapas */
     .papamapas {
         width: 100%;
         height: auto;
-        min-height: 0;
+        min-height: auto;
         padding: 0.75rem;
         box-sizing: border-box;
     }
@@ -1000,15 +1016,21 @@ nav {
 
     .uniformesimagen p {
         font-size: 1rem;
+        line-height: 1.45;
         text-align: center;
+        max-width: 18rem;
+        margin: 0 auto;
     }
 
     .icono-uniforme {
         position: static;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
         width: 1.75rem;
         height: 1.75rem;
         font-size: 1.5rem;
-        margin-top: 0.25rem;
+        margin-top: 1rem;
     }
 
     /* Inscriocion */
